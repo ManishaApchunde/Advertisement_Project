@@ -1,0 +1,212 @@
+scene,status,attempts,timestamp,error
+all_scripts,attempt_failed,1,2025-09-10 07:19:59.137252,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+all_scripts,attempt_failed,2,2025-09-10 07:20:01.215364,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+all_scripts,attempt_failed,3,2025-09-10 07:20:03.322982,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+all_scripts,failed,3,2025-09-10 07:20:05.337083,"Command 'python /content/stable-diffusion/Deforum_Stable_Diffusion.py --config ""/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json"" --outdir ""/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts"" --steps 50 --W 512 --H 512' returned non-zero exit status 2."
+amul_scene,attempt_failed,1,2025-09-10 07:20:05.428292,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+amul_scene,attempt_failed,2,2025-09-10 07:20:07.501627,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+amul_scene,attempt_failed,3,2025-09-10 07:20:09.569777,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+amul_scene,failed,3,2025-09-10 07:20:11.579090,"Command 'python /content/stable-diffusion/Deforum_Stable_Diffusion.py --config ""/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json"" --outdir ""/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene"" --steps 50 --W 512 --H 512' returned non-zero exit status 2."
+dove_scene,attempt_failed,1,2025-09-10 07:20:11.653274,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+dove_scene,attempt_failed,2,2025-09-10 07:20:13.743414,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+dove_scene,attempt_failed,3,2025-09-10 07:20:15.831807,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+dove_scene,failed,3,2025-09-10 07:20:17.840478,"Command 'python /content/stable-diffusion/Deforum_Stable_Diffusion.py --config ""/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/dove_scene.json"" --outdir ""/content/gdrive/MyDrive/AdProject/data/scene_output/dove_scene"" --steps 50 --W 512 --H 512' returned non-zero exit status 2."
+nike_scene,attempt_failed,1,2025-09-10 07:20:17.918000,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+nike_scene,attempt_failed,2,2025-09-10 07:20:19.985157,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+nike_scene,attempt_failed,3,2025-09-10 07:20:22.053898,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+nike_scene,failed,3,2025-09-10 07:20:24.061753,"Command 'python /content/stable-diffusion/Deforum_Stable_Diffusion.py --config ""/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/nike_scene.json"" --outdir ""/content/gdrive/MyDrive/AdProject/data/scene_output/nike_scene"" --steps 50 --W 512 --H 512' returned non-zero exit status 2."
+pepsi_scene,attempt_failed,1,2025-09-10 07:20:24.130585,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+pepsi_scene,attempt_failed,2,2025-09-10 07:20:26.222849,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+pepsi_scene,attempt_failed,3,2025-09-10 07:20:28.294229,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+pepsi_scene,failed,3,2025-09-10 07:20:30.302336,"Command 'python /content/stable-diffusion/Deforum_Stable_Diffusion.py --config ""/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/pepsi_scene.json"" --outdir ""/content/gdrive/MyDrive/AdProject/data/scene_output/pepsi_scene"" --steps 50 --W 512 --H 512' returned non-zero exit status 2."
+skybag_scene,attempt_failed,1,2025-09-10 07:20:30.373761,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+skybag_scene,attempt_failed,2,2025-09-10 07:20:32.439727,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+skybag_scene,attempt_failed,3,2025-09-10 07:20:34.505794,"python3: can't open file '/content/stable-diffusion/Deforum_Stable_Diffusion.py': [Errno 2] No such file or directory
+"
+skybag_scene,failed,3,2025-09-10 07:20:36.513637,"Command 'python /content/stable-diffusion/Deforum_Stable_Diffusion.py --config ""/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/skybag_scene.json"" --outdir ""/content/gdrive/MyDrive/AdProject/data/scene_output/skybag_scene"" --steps 50 --W 512 --H 512' returned non-zero exit status 2."
+all_scripts,attempt_failed,1,2025-09-10 07:40:03.720864,exit 1
+all_scripts,attempt_failed,2,2025-09-10 07:40:08.117409,exit 1
+all_scripts,attempt_failed,3,2025-09-10 07:40:11.975743,exit 1
+all_scripts,failed,3,2025-09-10 07:40:13.983515,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,2025-09-10 07:40:16.018577,exit 1
+amul_scene,attempt_failed,2,2025-09-10 07:40:20.621761,exit 1
+amul_scene,attempt_failed,3,2025-09-10 07:40:24.464871,exit 1
+amul_scene,failed,3,2025-09-10 07:40:26.472483,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+dove_scene,attempt_failed,1,2025-09-10 07:40:28.491028,exit 1
+dove_scene,attempt_failed,2,2025-09-10 07:40:33.061683,exit 1
+dove_scene,attempt_failed,3,2025-09-10 07:40:36.890716,exit 1
+dove_scene,failed,3,2025-09-10 07:40:38.898111,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/dove_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/dove_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+nike_scene,attempt_failed,1,2025-09-10 07:40:40.972857,exit 1
+nike_scene,attempt_failed,2,2025-09-10 07:40:45.494723,exit 1
+nike_scene,attempt_failed,3,2025-09-10 07:40:49.319996,exit 1
+nike_scene,failed,3,2025-09-10 07:40:51.327496,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/nike_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/nike_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+pepsi_scene,attempt_failed,1,2025-09-10 07:40:53.846179,exit 1
+pepsi_scene,attempt_failed,2,2025-09-10 07:40:59.152436,exit 1
+pepsi_scene,attempt_failed,3,2025-09-10 07:41:04.683766,exit 1
+pepsi_scene,failed,3,2025-09-10 07:41:06.695218,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/pepsi_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/pepsi_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+skybag_scene,attempt_failed,1,2025-09-10 07:41:08.676943,exit 1
+skybag_scene,attempt_failed,2,2025-09-10 07:41:13.232744,exit 1
+skybag_scene,attempt_failed,3,2025-09-10 07:41:17.058275,exit 1
+skybag_scene,failed,3,2025-09-10 07:41:19.065860,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/skybag_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/skybag_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+all_scripts,attempt_failed,1,2025-09-10 07:47:06.422678,exit 1
+all_scripts,attempt_failed,2,2025-09-10 07:47:12.295168,exit 1
+all_scripts,attempt_failed,3,2025-09-10 07:47:19.052714,exit 1
+all_scripts,failed,3,2025-09-10 07:47:21.069957,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,2025-09-10 07:47:25.010026,exit 1
+amul_scene,attempt_failed,2,2025-09-10 07:47:31.616868,exit 1
+amul_scene,attempt_failed,3,2025-09-10 07:47:37.633681,exit 1
+amul_scene,failed,3,2025-09-10 07:47:39.641646,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+dove_scene,attempt_failed,1,2025-09-10 07:47:44.114240,exit 1
+dove_scene,attempt_failed,2,2025-09-10 07:47:51.055173,exit 1
+dove_scene,attempt_failed,3,2025-09-10 07:47:58.276853,exit 1
+dove_scene,failed,3,2025-09-10 07:48:00.297203,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/dove_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/dove_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+nike_scene,attempt_failed,1,2025-09-10 07:48:04.230300,exit 1
+nike_scene,attempt_failed,2,2025-09-10 07:48:10.999014,exit 1
+nike_scene,attempt_failed,3,2025-09-10 07:48:16.968723,exit 1
+nike_scene,failed,3,2025-09-10 07:48:18.976844,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/nike_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/nike_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+pepsi_scene,attempt_failed,1,2025-09-10 07:48:23.640750,exit 1
+pepsi_scene,attempt_failed,2,2025-09-10 07:48:29.559126,exit 1
+pepsi_scene,attempt_failed,3,2025-09-10 07:48:35.931856,exit 1
+pepsi_scene,failed,3,2025-09-10 07:48:37.940193,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/pepsi_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/pepsi_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+skybag_scene,attempt_failed,1,2025-09-10 07:48:41.822347,exit 1
+skybag_scene,attempt_failed,2,2025-09-10 07:48:48.057819,exit 1
+skybag_scene,attempt_failed,3,2025-09-10 07:48:53.951541,exit 1
+skybag_scene,failed,3,2025-09-10 07:48:55.959406,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/skybag_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/skybag_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+all_scripts,attempt_failed,1,2025-09-10 07:51:46.757863,exit 1
+all_scripts,attempt_failed,2,2025-09-10 07:51:55.906764,exit 1
+all_scripts,attempt_failed,3,2025-09-10 07:52:05.903051,exit 1
+all_scripts,failed,3,2025-09-10 07:52:07.912529,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,2025-09-10 07:52:15.563328,exit 1
+amul_scene,attempt_failed,2,2025-09-10 07:52:24.453484,exit 1
+amul_scene,attempt_failed,3,2025-09-10 07:52:34.139948,exit 1
+amul_scene,failed,3,2025-09-10 07:52:36.147915,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+dove_scene,attempt_failed,1,2025-09-10 07:52:44.309773,exit 1
+dove_scene,attempt_failed,2,2025-09-10 07:52:55.036408,exit 1
+all_scripts,attempt_failed,1,2025-09-10 07:54:04.716549,exit 1
+all_scripts,attempt_failed,2,2025-09-10 07:54:15.572714,exit 1
+all_scripts,attempt_failed,3,2025-09-10 07:54:26.205613,exit 1
+all_scripts,failed,3,2025-09-10 07:54:28.214111,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,2025-09-10 07:54:37.542876,exit 1
+amul_scene,attempt_failed,2,2025-09-10 07:54:49.028285,exit 1
+all_scripts,attempt_failed,1,2025-09-10 07:56:29.701592,exit 1
+all_scripts,attempt_failed,2,2025-09-10 07:56:40.456479,exit 1
+all_scripts,attempt_failed,3,2025-09-10 07:56:51.062592,exit 1
+all_scripts,failed,3,2025-09-10 07:56:53.070952,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,2025-09-10 07:57:02.085506,exit 1
+amul_scene,attempt_failed,2,2025-09-10 07:57:13.752413,exit 1
+amul_scene,attempt_failed,3,2025-09-10 07:57:25.238182,exit 1
+amul_scene,failed,3,2025-09-10 07:57:27.246298,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+dove_scene,attempt_failed,1,2025-09-10 07:57:36.993515,exit 1
+dove_scene,attempt_failed,2,2025-09-10 07:57:50.588096,exit 1
+all_scripts,attempt_failed,1,2025-09-10 07:59:50.768304,exit 1
+all_scripts,attempt_failed,2,2025-09-10 08:00:02.150349,exit 1
+all_scripts,attempt_failed,3,2025-09-10 08:00:13.782331,exit 1
+all_scripts,failed,3,2025-09-10 08:00:15.790838,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,2025-09-10 08:00:25.547585,exit 1
+amul_scene,attempt_failed,2,2025-09-10 08:00:37.389155,exit 1
+amul_scene,attempt_failed,3,2025-09-10 08:00:49.240802,exit 1
+amul_scene,failed,3,2025-09-10 08:00:51.258909,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+dove_scene,attempt_failed,1,2025-09-10 08:01:00.064742,exit 1
+dove_scene,attempt_failed,2,2025-09-10 08:01:11.845052,exit 1
+dove_scene,attempt_failed,3,2025-09-10 08:01:23.372718,exit 1
+dove_scene,failed,3,2025-09-10 08:01:25.381339,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/dove_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/dove_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+nike_scene,attempt_failed,1,2025-09-10 08:01:35.116695,exit 1
+nike_scene,attempt_failed,2,2025-09-10 08:01:46.539288,exit 1
+all_scripts,attempt_failed,1,2025-09-10 08:02:45.816554,exit 1
+all_scripts,attempt_failed,2,2025-09-10 08:02:57.304632,exit 1
+all_scripts,attempt_failed,3,2025-09-10 08:03:08.016339,exit 1
+all_scripts,failed,3,2025-09-10 08:03:10.025410,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,2025-09-10 08:03:19.005186,exit 1
+amul_scene,attempt_failed,2,2025-09-10 08:03:30.732321,exit 1
+amul_scene,attempt_failed,3,2025-09-10 08:03:42.401355,exit 1
+amul_scene,failed,3,2025-09-10 08:03:44.409510,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+dove_scene,attempt_failed,1,2025-09-10 08:03:54.279057,exit 1
+dove_scene,attempt_failed,2,2025-09-10 08:04:07.139585,exit 1
+dove_scene,attempt_failed,3,2025-09-10 08:04:18.547146,exit 1
+dove_scene,failed,3,2025-09-10 08:04:20.557678,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/dove_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/dove_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+nike_scene,attempt_failed,1,2025-09-10 08:04:29.164657,exit 1
+nike_scene,attempt_failed,2,2025-09-10 08:04:39.676558,exit 1
+nike_scene,attempt_failed,3,2025-09-10 08:04:50.832582,exit 1
+nike_scene,failed,3,2025-09-10 08:04:52.840707,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/nike_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/nike_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+pepsi_scene,attempt_failed,1,2025-09-10 08:05:02.450111,exit 1
+pepsi_scene,attempt_failed,2,2025-09-10 08:05:14.087748,exit 1
+pepsi_scene,attempt_failed,3,2025-09-10 08:05:25.750957,exit 1
+pepsi_scene,failed,3,2025-09-10 08:05:27.759873,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/pepsi_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/pepsi_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+skybag_scene,attempt_failed,1,2025-09-10 08:05:37.407116,exit 1
+skybag_scene,attempt_failed,2,2025-09-10 08:05:50.926524,exit 1
+skybag_scene,attempt_failed,3,2025-09-10 08:06:01.863291,exit 1
+skybag_scene,failed,3,2025-09-10 08:06:03.872786,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/skybag_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/skybag_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+all_scripts,attempt_failed,1,2025-09-10 08:06:57.348539,exit 1
+all_scripts,attempt_failed,2,2025-09-10 08:07:08.096654,exit 1
+all_scripts,attempt_failed,3,2025-09-10 08:07:18.504062,exit 1
+all_scripts,failed,3,2025-09-10 08:07:20.519468,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,2025-09-10 08:07:29.842649,exit 1
+amul_scene,attempt_failed,2,2025-09-10 08:07:42.727827,exit 1
+amul_scene,attempt_failed,3,2025-09-10 08:07:54.128294,exit 1
+amul_scene,failed,3,2025-09-10 08:07:56.137224,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+dove_scene,attempt_failed,1,2025-09-10 08:08:05.600028,exit 1
+dove_scene,attempt_failed,2,2025-09-10 08:08:17.138948,exit 1
+dove_scene,attempt_failed,3,2025-09-10 08:08:28.654098,exit 1
+dove_scene,failed,3,2025-09-10 08:08:30.663703,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/dove_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/dove_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+nike_scene,attempt_failed,1,2025-09-10 08:08:39.210788,exit 1
+nike_scene,attempt_failed,2,2025-09-10 08:08:49.538046,exit 1
+nike_scene,attempt_failed,3,2025-09-10 08:09:00.642529,exit 1
+nike_scene,failed,3,2025-09-10 08:09:02.651419,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/nike_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/nike_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+pepsi_scene,attempt_failed,1,2025-09-10 08:09:13.142937,exit 1
+pepsi_scene,attempt_failed,2,2025-09-10 08:09:24.752268,exit 1
+pepsi_scene,attempt_failed,3,2025-09-10 08:09:36.337718,exit 1
+pepsi_scene,failed,3,2025-09-10 08:09:38.346175,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/pepsi_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/pepsi_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+skybag_scene,attempt_failed,1,2025-09-10 08:09:47.984267,exit 1
+skybag_scene,attempt_failed,2,2025-09-10 08:09:58.897871,exit 1
+skybag_scene,attempt_failed,3,2025-09-10 08:10:09.414042,exit 1
+skybag_scene,failed,3,2025-09-10 08:10:11.431254,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/skybag_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/skybag_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+all_scripts,attempt_failed,1,2025-09-10 08:12:20.842075,exit 1
+all_scripts,attempt_failed,2,2025-09-10 08:12:32.786776,exit 1
+all_scripts,attempt_failed,1,,exit 1
+all_scripts,attempt_failed,2,,exit 1
+all_scripts,attempt_failed,3,,exit 1
+all_scripts,failed,3,,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,,exit 1
+amul_scene,attempt_failed,2,,exit 1
+amul_scene,attempt_failed,3,,exit 1
+amul_scene,failed,3,,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+dove_scene,attempt_failed,1,,exit 1
+all_scripts,attempt_failed,1,2025-09-10 08:34:32.704080,exit 1
+all_scripts,attempt_failed,2,2025-09-10 08:34:43.711037,exit 1
+all_scripts,attempt_failed,3,2025-09-10 08:34:55.926273,exit 1
+all_scripts,failed,3,2025-09-10 08:34:57.936116,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/all_scripts.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/all_scripts', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+amul_scene,attempt_failed,1,2025-09-10 08:35:06.386688,exit 1
+amul_scene,attempt_failed,2,2025-09-10 08:35:17.274505,exit 1
+amul_scene,attempt_failed,3,2025-09-10 08:35:28.873615,exit 1
+amul_scene,failed,3,2025-09-10 08:35:30.883235,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/amul_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+dove_scene,attempt_failed,1,2025-09-10 08:35:40.671942,exit 1
+dove_scene,attempt_failed,2,2025-09-10 08:35:52.377705,exit 1
+dove_scene,attempt_failed,3,2025-09-10 08:36:04.212497,exit 1
+dove_scene,failed,3,2025-09-10 08:36:06.220988,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/dove_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/dove_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+nike_scene,attempt_failed,1,2025-09-10 08:36:15.515204,exit 1
+nike_scene,attempt_failed,2,2025-09-10 08:36:25.930794,exit 1
+nike_scene,attempt_failed,3,2025-09-10 08:36:37.612957,exit 1
+nike_scene,failed,3,2025-09-10 08:36:39.621673,"Command '['python', '/content/Deforum/Deforum_Stable_Diffusion.py', '--config', '/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/nike_scene.json', '--outdir', '/content/gdrive/MyDrive/AdProject/data/scene_output/nike_scene', '--steps', '50', '--W', '512', '--H', '512']' returned non-zero exit status 1."
+pepsi_scene,attempt_failed,1,2025-09-10 08:36:48.490413,exit 1
+pepsi_scene,attempt_failed,2,2025-09-10 08:36:59.998835,exit 1
+all_scripts,attempt_failed,1,2025-09-10 08:40:18.401578,exit 1
+all_scripts,attempt_failed,2,2025-09-10 08:40:30.120090,exit 1
+all_scripts,attempt_failed,1,2025-09-10 09:21:32.456171,
+all_scripts,attempt_failed,2,2025-09-10 09:21:44.189835,

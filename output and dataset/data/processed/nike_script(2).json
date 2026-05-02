@@ -1,0 +1,30 @@
+{
+    "Product": "Nike",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Opening scene showcasing the product.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "Close-up of product in use.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "Closing scene with tagline and logo.",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": ""
+    },
+    "TextOnScreen": ""
+}

@@ -1,0 +1,15 @@
+{
+    "Product": "Puma shoes",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Default opening scene showcasing the product.",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {},
+    "TextOnScreen": ""
+}

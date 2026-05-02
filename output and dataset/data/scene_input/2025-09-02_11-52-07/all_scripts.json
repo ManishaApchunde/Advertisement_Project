@@ -1,0 +1,157 @@
+[
+    {
+        "Product": "Skybag",
+        "AdType": "General",
+        "Headline": "",
+        "AdCopy": "",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Creative scene for Skybag",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 2,
+                "description": "Creative scene for Skybag",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 3,
+                "description": "Creative scene for Skybag",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            }
+        ],
+        "Voiceover": {
+            "English": "",
+            "Hindi": ""
+        },
+        "TextOnScreen": ""
+    },
+    {
+        "Product": "Dove",
+        "AdType": "General",
+        "Headline": "",
+        "AdCopy": "",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Creative scene for Dove",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 2,
+                "description": "Creative scene for Dove",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 3,
+                "description": "Creative scene for Dove",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            }
+        ],
+        "Voiceover": {
+            "English": "",
+            "Hindi": ""
+        },
+        "TextOnScreen": ""
+    },
+    {
+        "Product": "Pepsi",
+        "AdType": "General",
+        "Headline": "",
+        "AdCopy": "",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Creative scene for Pepsi",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 2,
+                "description": "Creative scene for Pepsi",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 3,
+                "description": "Creative scene for Pepsi",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            }
+        ],
+        "Voiceover": {
+            "English": "",
+            "Hindi": ""
+        },
+        "TextOnScreen": ""
+    },
+    {
+        "Product": "Nike",
+        "AdType": "General",
+        "Headline": "",
+        "AdCopy": "",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Creative scene for Nike",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 2,
+                "description": "Creative scene for Nike",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 3,
+                "description": "Creative scene for Nike",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            }
+        ],
+        "Voiceover": {
+            "English": "",
+            "Hindi": ""
+        },
+        "TextOnScreen": ""
+    },
+    {
+        "Product": "Amul",
+        "AdType": "General",
+        "Headline": "",
+        "AdCopy": "",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Creative scene for Amul",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 2,
+                "description": "Creative scene for Amul",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            },
+            {
+                "id": 3,
+                "description": "Creative scene for Amul",
+                "location": "Generic location",
+                "emotion": "Neutral"
+            }
+        ],
+        "Voiceover": {
+            "English": "",
+            "Hindi": ""
+        },
+        "TextOnScreen": ""
+    }
+]

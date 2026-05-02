@@ -1,0 +1,30 @@
+{
+    "Product": "Skybag",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Additional creative scene for Skybag.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "Additional creative scene for Skybag.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "Additional creative scene for Skybag.",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": " **Headline:** Go On. Your Journey Awaits. / आगे बढ़ो। तुम्हारी मंज़िल बुला रही है। **Voiceover (Hindi):** हर सफर एक सपने से शुरू होता है। अनजान में विश्वास की एक छलांग। खुद से किया हुआ एक शांत वादा। **Text on Screen (Hindi):** तुम्हारी यात्रा शुरू होती है। **Voiceover (Hindi):** महत्वाकांक्षी शुरुआत से नई ऊंचाइयों को जीतने तक, आप सिर्फ सामान नहीं ढोते। आप अपनी लगन, अपनी महत्वाकांक्षा, अपना अगला बड़ा विचार ढोते हैं। **Text on Screen (Hindi):** अपनी महत्वाकांक्षा साथ ले चलो। **Voiceover (Hindi):** दुनिया घूमो। खुद को खोजो। हर राह, हर क्षितिज, एक नई कहानी लिखने का इंतजार कर रहा है। आज़ाद हो जाओ, रोमांच को अपनाओ। **Text on Screen (Hindi):** अपनी दुनिया खोजो। **Voiceover (Hindi):** स्काईबैग। हर सफर के लिए बना है। हर सपने के लिए बना है। आपकी कहानी अब शुरू होती है। आगे बढ़ो। स्काईबैग। आगे बढ़ो।"
+    },
+    "TextOnScreen": ""
+}

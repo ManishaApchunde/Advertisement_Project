@@ -1,0 +1,14 @@
+{
+    "prompt": "A young woman, sweat glistening on her forehead, puts down her paint brush, stepping back to admire a vibrant, finished mural on a city wall. She smiles, a look of immense satisfaction. She reaches for a chilled Pepsi bottle from a cooler nearby, takes a long, satisfying sip.",
+    "steps": 50,
+    "width": 512,
+    "height": 512,
+    "fps": 24,
+    "frames": 120,
+    "motion": {
+        "zoom_total": 1.08,
+        "pan_x_total": 0.05,
+        "pan_y_total": -0.03,
+        "rotate_total_deg": 2.0
+    }
+}

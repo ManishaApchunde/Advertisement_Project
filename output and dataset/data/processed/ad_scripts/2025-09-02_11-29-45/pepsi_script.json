@@ -1,0 +1,42 @@
+{
+    "Product": "Pepsi",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Creative cinematic scene for Pepsi",
+            "location": "Unique location",
+            "emotion": "Inspiring",
+            "Voiceover": {
+                "English": "Voiceover for Pepsi in English",
+                "Hindi": "Voiceover for Pepsi in Hindi"
+            }
+        },
+        {
+            "id": 2,
+            "description": "Creative cinematic scene for Pepsi",
+            "location": "Unique location",
+            "emotion": "Inspiring",
+            "Voiceover": {
+                "English": "Voiceover for Pepsi in English",
+                "Hindi": "Voiceover for Pepsi in Hindi"
+            }
+        },
+        {
+            "id": 3,
+            "description": "Creative cinematic scene for Pepsi",
+            "location": "Unique location",
+            "emotion": "Inspiring",
+            "Voiceover": {
+                "English": "Voiceover for Pepsi in English",
+                "Hindi": "Voiceover for Pepsi in Hindi"
+            }
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": ""
+    },
+    "TextOnScreen": ""
+}

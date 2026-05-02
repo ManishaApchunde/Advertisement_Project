@@ -1,0 +1,31 @@
+{
+    "Product": "Tesla Model S",
+    "AdType": "Video Commercial",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Creative scene for Tesla Model S",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "Creative scene for Tesla Model S",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "Creative scene for Tesla Model S",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": ""
+    },
+    "TextOnScreen": "“Drive the Future”"
+}

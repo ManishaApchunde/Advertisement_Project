@@ -1,0 +1,31 @@
+{
+    "Product": "Amul",
+    "AdType": "General",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Creative scene for Amul",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "Creative scene for Amul",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "Creative scene for Amul",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": ""
+    },
+    "TextOnScreen": ""
+}

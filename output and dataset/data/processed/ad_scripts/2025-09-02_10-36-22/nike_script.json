@@ -1,0 +1,30 @@
+{
+    "Product": "Nike",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Creative scene for Nike",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "Creative scene for Nike",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "Creative scene for Nike",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": " *   **Voiceover (Hindi):** हर सफ़र एक पहले कदम से शुरू होता है। या कभी, एक हichkichaahat से। वो धीमी सी आवाज़, 'क्या मैं कर पाऊंगा?' – अक्सर हमें रोक लेती है। *   **Voiceover (Hindi):** पर आपके अंदर एक जुनून है, एक चिंगारी जो जले बिना नहीं रह सकती। यह सिर्फ़ मंज़िल पाने की बात नहीं; यह शुरू करने की हिम्मत है। जब साँस फूलने लगे, तब भी लगे रहने का जज़्बा है। यह यकीन कि आपकी हर छोटी कोशिश अनमोल है। *   **Voiceover (Hindi):** तो, किसका इंतज़ार है? आपकी क्षमता सिर्फ़ एक सपना नहीं; यह एक पुकार है, एक मौक़ा है। सिर्फ़ सोचो मत। सिर्फ़ ख़्वाहिश मत करो। *   **Voiceover (Hindi):** आगे बढ़ो। उस ताक़त को महसूस करो। अपने जज़्बे को आज़ाद करो। बस कर डालो!"
+    },
+    "TextOnScreen": ""
+}

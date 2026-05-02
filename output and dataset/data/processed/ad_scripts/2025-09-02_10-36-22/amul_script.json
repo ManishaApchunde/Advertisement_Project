@@ -1,0 +1,30 @@
+{
+    "Product": "Amul",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Creative scene for Amul",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "Creative scene for Amul",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "Creative scene for Amul",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": " *   **Voiceover (Hindi):** हर सपने की शुरुआत एक चिंगारी से होती है। एक अनकही लगन, जिसे शुद्ध पोषण से सींचा जाता है। *   **Voiceover (Hindi):** जब हम प्रयास करते हैं, सहयोग करते हैं और कुछ बनाते हैं, तो भीतर की शक्ति और साझा खुशियाँ ही हमें आगे बढ़ाती हैं। अमूल, आपकी यात्रा के हर कदम को ऊर्जा देता है। *   **Voiceover (Hindi):** और जब सपने ऊँची उड़ान भरते हैं, तो वह पल संजोने लायक होता है। एक ऐसी विरासत, जो शुद्ध इरादों, शुद्ध प्रयासों और पीढ़ियों से आपके भरोसेमंद शुद्धता पर बनी है। *   **Voiceover (Hindi):** अमूल। भारत की आकांक्षाओं को पोषण देता, हर पल को खास बनाता। क्योंकि हर सपने को शुद्धता का साथ चाहिए।"
+    },
+    "TextOnScreen": ""
+}

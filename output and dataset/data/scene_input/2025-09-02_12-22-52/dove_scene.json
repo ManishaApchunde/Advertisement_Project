@@ -1,0 +1,14 @@
+{
+    "prompt": "A young woman, with diverse skin tone, steps out of the shower, gently wraps herself in a towel. She looks at her reflection in the mirror, not critically, but with a soft smile and contentment, touching her freshly moisturized arm. A bottle of Dove body wash/bar is visible on the counter.",
+    "steps": 50,
+    "width": 512,
+    "height": 512,
+    "fps": 24,
+    "frames": 120,
+    "motion": {
+        "zoom_total": 1.08,
+        "pan_x_total": 0.05,
+        "pan_y_total": -0.03,
+        "rotate_total_deg": 2.0
+    }
+}

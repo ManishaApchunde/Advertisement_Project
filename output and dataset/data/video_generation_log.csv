@@ -1,0 +1,155 @@
+timestamp,scene_file,script_file,output_path,elapsed_time_s,status,error_message
+2025-09-05 07:02:47.756061,/content/gdrive/MyDrive/AdProject/data/scene_input/skybag_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/skybag_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/skybag_scene.mp4,0.09,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:47.852642,/content/gdrive/MyDrive/AdProject/data/scene_input/pepsi_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/pepsi_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/pepsi_scene.mp4,0.2,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:47.947181,/content/gdrive/MyDrive/AdProject/data/scene_input/dove_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/dove_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/dove_scene.mp4,0.29,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:48.042246,/content/gdrive/MyDrive/AdProject/data/scene_input/nike_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/nike_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/nike_scene.mp4,0.38,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:48.156359,/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-19-30/ola_electric_scooter_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-19-30/ola_electric_scooter_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/ola_electric_scooter_scene.mp4,0.5,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:48.264373,/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/skybag_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/skybag_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/skybag_scene.mp4,0.6,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:48.421318,/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/dove_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/dove_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/dove_scene.mp4,0.76,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:48.579070,/content/gdrive/MyDrive/AdProject/data/scene_input/amul_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/amul_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/amul_scene.mp4,0.92,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:48.679077,/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/pepsi_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/pepsi_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/pepsi_scene.mp4,1.02,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:48.774940,/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/nike_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/nike_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/nike_scene.mp4,1.11,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"
+2025-09-05 07:02:48.870399,/content/gdrive/MyDrive/AdProject/data/scene_input/2025-09-02_12-22-52/amul_scene.json,/content/gdrive/MyDrive/AdProject/data/processed/ad_scripts/2025-09-02_12-22-52/amul_script.txt,/content/gdrive/MyDrive/AdProject/data/generated_videos/amul_scene.mp4,1.21,failure,"Deforum script failed:
+Traceback (most recent call last):
+  File ""/content/deforum-stable-diffusion/Deforum_Stable_Diffusion.py"", line 23, in <module>
+    sub_p_res = subprocess.run(['nvidia-smi', '--query-gpu=name,memory.total,memory.free', '--format=csv,noheader'], stdout=subprocess.PIPE).stdout.decode('utf-8')
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ""/usr/lib/python3.12/subprocess.py"", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File ""/usr/lib/python3.12/subprocess.py"", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'nvidia-smi'
+"

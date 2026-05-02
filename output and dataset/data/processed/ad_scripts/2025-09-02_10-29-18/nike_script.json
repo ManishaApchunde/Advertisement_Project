@@ -1,0 +1,30 @@
+{
+    "Product": "Nike",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Additional creative scene for Nike.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "Additional creative scene for Nike.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "Additional creative scene for Nike.",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": " *   **Voiceover (Hindi):** हर सफ़र एक चुनाव से शुरू होता है। उठने का, बढ़ने का, कल को चुनौती देने का। *   **Voiceover (Hindi):** यह प्रयास में है, गिरने में, और फिर उठने में है। यह और ऊपर उठने की साझा खुशी में है। *   **Voiceover (Hindi):** यह परफेक्ट होने के बारे में नहीं है। यह आपकी ताकत, आपका संतुलन, आपकी अपनी ताल खोजने के बारे में है। *   **Voiceover (Hindi):** हर साँस। हर कदम। हर सपना। नाइकी आपके साथ है। उस भावना को शक्ति देता है जो हम सभी को प्रेरित करती है। बस कर गुज़र।"
+    },
+    "TextOnScreen": ""
+}

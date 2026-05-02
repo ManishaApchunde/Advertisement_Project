@@ -1,0 +1,117 @@
+[
+    {
+        "Product": "Skybag",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Opening scene showcasing the product.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 2,
+                "description": "Close-up of product in use.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 3,
+                "description": "Closing scene with tagline and logo.",
+                "location": "",
+                "emotion": ""
+            }
+        ]
+    },
+    {
+        "Product": "Dove",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Opening scene showcasing the product.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 2,
+                "description": "Close-up of product in use.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 3,
+                "description": "Closing scene with tagline and logo.",
+                "location": "",
+                "emotion": ""
+            }
+        ]
+    },
+    {
+        "Product": "Pepsi",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Opening scene showcasing the product.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 2,
+                "description": "Close-up of product in use.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 3,
+                "description": "Closing scene with tagline and logo.",
+                "location": "",
+                "emotion": ""
+            }
+        ]
+    },
+    {
+        "Product": "Nike",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Opening scene showcasing the product.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 2,
+                "description": "Close-up of product in use.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 3,
+                "description": "Closing scene with tagline and logo.",
+                "location": "",
+                "emotion": ""
+            }
+        ]
+    },
+    {
+        "Product": "Amul",
+        "Scenes": [
+            {
+                "id": 1,
+                "description": "Opening scene showcasing the product.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 2,
+                "description": "Close-up of product in use.",
+                "location": "",
+                "emotion": ""
+            },
+            {
+                "id": 3,
+                "description": "Closing scene with tagline and logo.",
+                "location": "",
+                "emotion": ""
+            }
+        ]
+    }
+]

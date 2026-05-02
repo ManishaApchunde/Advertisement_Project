@@ -1,0 +1,30 @@
+{
+    "Product": "Nike",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Opening scene showcasing the product.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "Close-up of product in use.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "Closing scene with tagline and logo.",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": " *   **Voiceover (Hindi):** \"हर दिन एक चुनाव से शुरू होता है। रुके रहने का, या आगे बढ़ने का। सोचने का, या यह देखने का कि आप सचमुच क्या कर सकते हैं।\" *   **Voiceover (Hindi):** \"यह हमेशा आसान नहीं होता। पहाड़ ज़्यादा ऊँचा लगता है, रास्ता लंबा, और शक फुसफुसाता है। लेकिन आपके अंदर एक लय है। एक धड़कन जो कहती है: चलते रहो।\" *   **Voiceover (Hindi): \"वह पल। जब मेहनत रंग लाती है। जब असंभव 'मैंने कर दिखाया' बन जाता है। वह सिर्फ एक अंतिम रेखा नहीं। वह सब कुछ और का आरंभ है।\" *   **Voiceover (Hindi):** \"पहले कदम से आखिरी छलांग तक, नाइकी आपके साथ है। न सिर्फ आपके पहने हुए गियर में, बल्कि उस भावना में जो आप अपने साथ रखते हैं।\""
+    },
+    "TextOnScreen": ""
+}

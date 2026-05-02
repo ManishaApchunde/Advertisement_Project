@@ -1,0 +1,14 @@
+{
+    "prompt": "A young child (around 5-7 years old) happily drinks a glass of Amul milk, a milk mustache forming. The scene transitions to the child a few years older, energetically playing cricket with friends in a park.",
+    "steps": 50,
+    "width": 512,
+    "height": 512,
+    "fps": 24,
+    "frames": 120,
+    "motion": {
+        "zoom_total": 1.08,
+        "pan_x_total": 0.05,
+        "pan_y_total": -0.03,
+        "rotate_total_deg": 2.0
+    }
+}

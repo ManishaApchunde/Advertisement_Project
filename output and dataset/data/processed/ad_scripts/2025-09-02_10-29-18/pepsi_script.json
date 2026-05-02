@@ -1,0 +1,30 @@
+{
+    "Product": "Pepsi",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "Additional creative scene for Pepsi.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "Additional creative scene for Pepsi.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "Additional creative scene for Pepsi.",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": " \"हर शांति भरे शक में, हर मुश्किल कदम में, और हर देर रात की मेहनत में... एक पल है जो आपका इंतज़ार कर रहा है। एक पल जब आप आगे बढ़ने का, कुछ नया बनाने का, जीतने का फैसला करते हैं। उस चिंगारी में, उस विश्वास में, असली ताज़गी का एहसास है। सिर्फ पल को जियो मत, उसे अपना बनाओ। Pepsi के साथ। चलो, अपनी अगली उड़ान भरो।\""
+    },
+    "TextOnScreen": ""
+}

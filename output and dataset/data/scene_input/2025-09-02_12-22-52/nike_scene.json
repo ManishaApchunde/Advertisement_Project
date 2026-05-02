@@ -1,0 +1,14 @@
+{
+    "prompt": "A young woman (20s) in Nike running gear, initially looking tired but determined, pushes through a morning run. Her stride becomes smoother, a faint smile appearing as the sun rises. Close-up on her Nike shoes hitting the pavement.",
+    "steps": 50,
+    "width": 512,
+    "height": 512,
+    "fps": 24,
+    "frames": 120,
+    "motion": {
+        "zoom_total": 1.08,
+        "pan_x_total": 0.05,
+        "pan_y_total": -0.03,
+        "rotate_total_deg": 2.0
+    }
+}

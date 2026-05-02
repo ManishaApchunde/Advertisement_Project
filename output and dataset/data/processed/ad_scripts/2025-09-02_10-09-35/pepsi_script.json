@@ -1,0 +1,72 @@
+{
+    "Product": "Pepsi",
+    "Headline": "",
+    "AdCopy": "",
+    "Scenes": [
+        {
+            "id": 1,
+            "description": "A young woman stands at the base of a challenging mountain trail, looking up, a mix of apprehension and determination on her face. Her backpack is ready.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 2,
+            "description": "A student stares at a blank document on a laptop screen, fingers hovering over the keyboard, a complex problem weighing on their mind.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 3,
+            "description": "A street artist gazes at a large, unpainted wall in an urban setting, an empty spray paint can held loosely. *SOUND:* Soft, ambient sounds – distant city hum, gentle wind. An inspiring, understated musical motif begins. **Voiceover (English):** \"Every great story begins with a single step. A moment of choice.\" **Voiceover (Hindi):** **Scene 2:** *VISUALS:* The same individuals, now fully engaged and active, showing effort and passion.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 4,
+            "description": "The young woman, halfway up the mountain, is confidently navigating a rocky path. Sweat beads on her forehead, but there's a determined smile.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 5,
+            "description": "The student is now intensely typing, lines of code or prose rapidly filling the screen, a look of focused concentration and occasional breakthrough.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 6,
+            "description": "The street artist is dynamically spraying vibrant colors, the mural taking shape with bold strokes and artistic flair. Energy and passion are evident in their movements. *SOUND:* Music builds in intensity, becoming more uplifting. Sounds of activity: confident footsteps, rapid keyboard clicks, spray can hiss, all integrated into the rising music. **Voiceover (English):** \"To dream, to dare, to do. It’s in those quiet moments of resolve, and the loud celebrations of triumph, that you truly come alive.\" **Voiceover (Hindi):** **Scene 3:** *VISUALS:* The peak of achievement and the ultimate refreshment.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 7,
+            "description": "The woman reaches the mountain summit, takes a deep, satisfying breath, and gazes at the breathtaking panoramic view. She pulls a perfectly chilled Pepsi from her backpack, opens it with a satisfying *fizz*, and takes a long, refreshing sip, a wide smile of pure bliss.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 8,
+            "description": "The student leans back from their laptop, code successfully compiled/project completed, a triumphant grin. A friend high-fives them and hands them a Pepsi; they clink bottles in celebration.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 9,
+            "description": "The street artist steps back, admiring their stunning, completed mural. Passersby stop, captivated and appreciative. The artist grabs a Pepsi, takes a sip, feeling refreshed and proud.",
+            "location": "",
+            "emotion": ""
+        },
+        {
+            "id": 10,
+            "description": "Close-up shot of the iconic Pepsi logo on the bottle, condensation visible, being lifted to lips. *SOUND:* Music swells into a powerful, celebratory crescendo. The distinct *fizz* of the Pepsi, satisfied sighs, cheers, and applause. **Voiceover (English):** \"Don’t just live the routine; live your extraordinary. Push your limits. Chase your passion. And when you do, know that the refreshing taste of Pepsi is there to fuel your spirit. For the ones who choose to sparkle. For the ones who live on their own terms.\" **Voiceover (Hindi):** --- **Text on Screen:** (Appears briefly after Scene 2, then prominently at the end) English: Live Your Story. (Final screen, bold and prominent) English: PEPSI. Rise Up. Refresh Your World.",
+            "location": "",
+            "emotion": ""
+        }
+    ],
+    "Voiceover": {
+        "English": "",
+        "Hindi": " Hindi: आपका पल। आपकी चिंगारी। आपकी पेप्सी। \"हर बड़ी कहानी एक कदम से शुरू होती है। एक चुनाव का पल।\" \"सपने देखने का, हिम्मत करने का, कर दिखाने का। यह आपके दृढ़ संकल्प के शांत पलों में है, और जीत के ज़ोरदार जश्न में है, कि आप सचमुच जीवंत हो उठते हैं।\" \"सिर्फ दिनचर्या मत जियो; अपनी असाधारण ज़िंदगी जियो। अपनी सीमाओं को पार करो। अपने जुनून का पीछा करो। और जब आप ऐसा करते हैं, तो जानो कि पेप्सी का ताज़गी भरा स्वाद आपकी भावना को ऊर्जा देने के लिए है। उन लोगों के लिए जो चमकना चुनते हैं। उन लोगों के लिए जो अपनी शर्तों पर जीते हैं।\" Hindi: अपनी कहानी जियो। Hindi: पेप्सी। उठो। अपनी दुनिया ताज़ा करो।"
+    },
+    "TextOnScreen": ""
+}

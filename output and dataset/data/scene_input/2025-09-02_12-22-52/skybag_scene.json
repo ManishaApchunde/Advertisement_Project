@@ -1,0 +1,14 @@
+{
+    "prompt": "A young woman, brightly dressed, confidently pulls her sleek Skybag trolley through a bustling, sunlit airport terminal. She pauses, looking out a large window at planes taking off, a hopeful smile on her face. She checks her boarding pass, then looks forward with determination.",
+    "steps": 50,
+    "width": 512,
+    "height": 512,
+    "fps": 24,
+    "frames": 120,
+    "motion": {
+        "zoom_total": 1.08,
+        "pan_x_total": 0.05,
+        "pan_y_total": -0.03,
+        "rotate_total_deg": 2.0
+    }
+}
